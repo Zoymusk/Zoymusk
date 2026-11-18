@@ -31,7 +31,6 @@ I build AI agents, RAG systems, and backend tools that solve real problems. Merg
 **AI:** RAG · Spring AI · Groq · Gemini · MCP · Vector Search · Function Calling
 
 ### 📊 GitHub
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Zoymusk&show_icons=true&hide_border=true&theme=transparent)
 ![GitHub Streak](https://streak-stats.demolab.com?user=Zoymusk&hide_border=true&theme=transparent)
 
 **Build. Ship. Improve. Repeat. 🚀**
