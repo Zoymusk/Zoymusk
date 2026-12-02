@@ -28,8 +28,6 @@ I build AI agents, RAG systems, and backend tools that solve real problems. Merg
 ### 🛠️ Stack
 ![Tech Stack](https://skillicons.dev/icons?i=java,kotlin,spring,js,ts,react,nextjs,postgres,mysql,docker,firebase,gcp,git,github)
 
-**AI:** RAG · Spring AI · Groq · Gemini · MCP · Vector Search · Function Calling
-
 ### 📊 GitHub
 ![GitHub Streak](https://streak-stats.demolab.com?user=Zoymusk&hide_border=true&theme=transparent)
 
